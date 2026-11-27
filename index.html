@@ -158,5 +158,13 @@ function searchPosts(q){q=q.trim().toLowerCase();if(!q){renderFeed();return}rend
 function wipe(){if(!confirm("Effacer les comptes et toutes les données locales ?"))return;["bm_accounts","bm_user","bm_posts","bm_stories","bm_products","bm_chats","bm_helps"].forEach(k=>localStorage.removeItem(k));location.reload()}
 if(user&&accounts.some(a=>a.id===user.id)){enterApp()}else{$("auth").style.display="block";authMode("login")}
 </script>
+ const firebaseConfig = {
+  apiKey: "AIzaSyBYPOLQSDTIfaSkuMZAnHGSxUZHMEhXJJQ",
+  authDomain: "bogande-ma-ville.firebaseapp.com",
+  projectId: "bogande-ma-ville",
+  storageBucket: "bogande-ma-ville.firebasestorage.app",
+  messagingSenderId: "691978218816",
+  appId: "1:691978218816:web:51b549643b573f3cc95ea5"
+};
 </body>
 </html>
